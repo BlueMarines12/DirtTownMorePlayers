@@ -12,8 +12,8 @@ using System.Windows.Forms;
 [assembly: AssemblyCompany("BlueMarines12")]
 [assembly: AssemblyCopyright("Copyright (c) 2026 PSYCHOdk1, BlueMarines12. MIT License. Based on the original mod by PSYCHO.")]
 [assembly: AssemblyVersion("2.0.0.0")]
-[assembly: AssemblyFileVersion("2.4.0.0")]
-[assembly: AssemblyInformationalVersion("2.4.0")]
+[assembly: AssemblyFileVersion("2.4.1.0")]
+[assembly: AssemblyInformationalVersion("2.4.1")]
 
 namespace DirtTownMorePlayers
 {
@@ -63,7 +63,7 @@ namespace DirtTownMorePlayers
 
             var title = new Label { Text = "Dirt Town More Players", Font = new Font("Segoe UI Semibold", 15f),
                                     ForeColor = Theme.Text, AutoSize = true, Location = new Point(20, 16) };
-            var by = new Label { Text = "v" + UpdateCheck.Show(UpdateCheck.Current) + " by BlueMarines12  ·  based on PSYCHOdk1 & PSYCHO",
+            var by = new Label { Text = "v" + UpdateCheck.Show(UpdateCheck.Current) + " by BlueMarines12  ·  based on PSYCHOdk1 and PSYCHO",
                                  ForeColor = Theme.Muted,
                                  AutoSize = true, Location = new Point(22, 48) };
 
