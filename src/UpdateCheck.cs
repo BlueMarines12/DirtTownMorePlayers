@@ -10,7 +10,7 @@ namespace DirtTownMorePlayers
     /// Releases page and you download the new version yourself.
     static class UpdateCheck
     {
-        public const string Repo = "PSYCHOdk1/DirtTownMorePlayers";
+        public const string Repo = "BlueMarines12/DirtTownMorePlayers";
         public const string ReleasesPage = "https://github.com/" + Repo + "/releases/latest";
         const string Api = "https://api.github.com/repos/" + Repo + "/releases/latest";
 
