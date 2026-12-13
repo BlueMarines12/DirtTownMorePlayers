@@ -8,12 +8,12 @@ using System.Windows.Forms;
 
 [assembly: AssemblyTitle("Dirt Town More Players")]
 [assembly: AssemblyProduct("Dirt Town More Players")]
-[assembly: AssemblyDescription("Unofficial mod: lets you host Dirt Town with up to 8 players. Source: github.com/PSYCHOdk1/DirtTownMorePlayers")]
-[assembly: AssemblyCompany("PSYCHOdk1")]
-[assembly: AssemblyCopyright("Copyright (c) 2026 PSYCHOdk1. MIT License. Based on the original mod by PSYCHO.")]
+[assembly: AssemblyDescription("Unofficial mod: lets you host Dirt Town with up to 8 players. Source: github.com/BlueMarines12/DirtTownMorePlayers")]
+[assembly: AssemblyCompany("BlueMarines12")]
+[assembly: AssemblyCopyright("Copyright (c) 2026 PSYCHOdk1, BlueMarines12. MIT License. Based on the original mod by PSYCHO.")]
 [assembly: AssemblyVersion("2.0.0.0")]
-[assembly: AssemblyFileVersion("2.1.0.0")]
-[assembly: AssemblyInformationalVersion("2.1.0")]
+[assembly: AssemblyFileVersion("2.4.0.0")]
+[assembly: AssemblyInformationalVersion("2.4.0")]
 
 namespace DirtTownMorePlayers
 {
@@ -63,7 +63,7 @@ namespace DirtTownMorePlayers
 
             var title = new Label { Text = "Dirt Town More Players", Font = new Font("Segoe UI Semibold", 15f),
                                     ForeColor = Theme.Text, AutoSize = true, Location = new Point(20, 16) };
-            var by = new Label { Text = "v" + UpdateCheck.Show(UpdateCheck.Current) + " by PSYCHOdk1  ·  original by PSYCHO  ·  unofficial",
+            var by = new Label { Text = "v" + UpdateCheck.Show(UpdateCheck.Current) + " by BlueMarines12  ·  based on PSYCHOdk1 & PSYCHO",
                                  ForeColor = Theme.Muted,
                                  AutoSize = true, Location = new Point(22, 48) };
 
