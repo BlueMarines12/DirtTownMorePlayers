@@ -1,4 +1,4 @@
-DIRT TOWN MORE PLAYERS v2.4.0 - by BlueMarines12, based on PSYCHOdk1 and PSYCHO
+DIRT TOWN MORE PLAYERS v2.4.1 - by BlueMarines12, based on PSYCHOdk1 and PSYCHO
 ===========================================================================
 
 Lets you host Dirt Town with up to 8 players instead of 4.
@@ -55,6 +55,11 @@ It finds the code to change by searching, not by fixed addresses, so it works
 with Dirt Town 0.1.0 and the December 2026 update and should keep working
 through small updates. If an update changes things too much, it says
 "Dirt Town was updated" and leaves the game alone.
+
+KNOWN ISSUE: with a recent Dirt Town update, the 5th player (and later) can
+get "Impossible de rejoindre: le jeu de l'hote est modifie" / "the host's game
+is modified" and can't join, even though the host's app shows 8 players. The
+check is done by the joining player's game, so this mod can't change it.
 
 
 CREDITS
